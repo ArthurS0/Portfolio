@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfólio — Arthur Souza</title>
+  <meta name="description" content="Portfólio profissional — projetos, habilidades e contato." />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#94a3b8; --accent:#7c3aed; --glass: rgba(255,255,255,0.04);
+      --radius:16px; --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: linear-gradient(180deg,#071027 0%, #071025 40%, #07112b 100%); color:#e6eef8; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;}
+    .wrap{max-width:var(--maxw);margin:40px auto;padding:28px}
+    header{display:flex;align-items:center;gap:20px}
+    .avatar{width:104px;height:104px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#06b6d4);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 30px rgba(12,17,40,0.6);flex-shrink:0}
+    .avatar img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:4px solid rgba(255,255,255,0.06)}
+    .title h1{margin:0;font-size:28px;letter-spacing:-0.6px}
+    .title p{margin:6px 0 0;color:var(--muted)}
+
+    .hero{display:grid;grid-template-columns:1fr 340px;gap:26px;margin-top:26px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:var(--radius); padding:18px; box-shadow: 0 6px 30px rgba(2,6,23,0.6); border:1px solid rgba(255,255,255,0.03)}
+
+    .about p{color:var(--muted);line-height:1.6}
+    .cta{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+    .btn{padding:10px 14px;border-radius:12px;border:none;background:linear-gradient(90deg,var(--accent),#06b6d4);color:white;font-weight:600;cursor:pointer;box-shadow:0 8px 24px rgba(124,58,237,0.18); text-decoration: none;}
+
+    .stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    .stat{flex:1;min-width:120px;padding:12px;border-radius:12px;background:var(--glass);text-align:center}
+    .stat strong{display:block;font-size:18px}
+    .stat small{color:var(--muted)}
+
+    .projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:18px}
+    .proj{display:flex;flex-direction:column;gap:10px;padding:14px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03)}
+    .proj .thumb{height:140px;border-radius:10px;background:linear-gradient(135deg,#0b1220,#07112b);display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:600}
+    .proj h3{margin:0}
+    .proj p{margin:0;color:var(--muted);font-size:13px}
+    .proj .tags{display:flex;gap:8px;flex-wrap:wrap}
+    .tag{padding:6px 8px;border-radius:999px;background:rgba(255,255,255,0.03);font-size:12px;color:var(--muted)}
+
+    .skills{display:flex;gap:12px;flex-wrap:wrap}
+    .skill{flex:1;min-width:160px;padding:12px;border-radius:12px;background:var(--glass);text-align:center}
+    .skill .bar{height:10px;background:rgba(255,255,255,0.04);border-radius:999px;margin-top:8px;overflow:hidden}
+    .skill .bar > i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),#06b6d4);width:60%}
+
+    .exp-item{display:flex;gap:12px;padding:10px 0;border-bottom:1px dashed rgba(255,255,255,0.02)}
+    .exp-item:last-child{border-bottom:0}
+    .exp-item h4{margin:0}
+    .exp-item p{margin:6px 0 0;color:var(--muted);font-size:13px}
+
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .field{display:flex;flex-direction:column}
+    input,textarea{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px;border-radius:8px;color:inherit}
+    textarea{min-height:120px}
+
+    footer{margin-top:26px;text-align:center;color:var(--muted);font-size:13px}
+
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .projects-grid{grid-template-columns:1fr}
+      .contact-grid{grid-template-columns:1fr}
+    }
+
+    .card{transform:translateY(0);transition:transform .35s ease, box-shadow .35s ease}
+    .card:hover{transform:translateY(-6px);box-shadow:0 18px 60px rgba(2,6,23,0.7)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar card">
+        <img src="https://raw.githubusercontent.com/ArthurS0/Projeto-Hotel/refs/heads/main/front/images/arthur.jpg" alt="Avatar" />
+      </div>
+      <div class="title">
+        <h1> Arthur — <span style="color:var(--accent);">Frontend Developer</span></h1>
+        <p>Designer & Desenvolvedor web | UI/UX | React, HTML, CSS, JS</p>
+        <div class="cta">
+          <a class="btn" href="#projects">Ver projetos</a>
+          <a class="btn ghost" href="mailto:arthursouzadeoliveira70@gmail.com">Contatar</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="hero">
+      <section class="card about">
+        <h2>Sobre</h2>
+        <p>Sou desenvolvedor front-end com foco em construir interfaces modernas e rápidas. Gosto de criar projetos com foco em performance, usabilidade e responsividade. Aqui estão alguns dos meus projetos e experiências mais relevantes.</p>
+
+        <div class="stats">
+          <div class="stat"><strong>1+</strong><small>Ano de experiência</small></div>
+          <div class="stat"><strong>4</strong><small>Projetos desenvolvidos</small></div>
+          <div class="stat"><strong>Freelance</strong><small>Disponível</small></div>
+        </div>
+
+        <h3 style="margin-top:14px">Habilidades</h3>
+        <div class="skills">
+          <div class="skill"><strong>HTML & CSS</strong><div class="bar"><i style="width:95%"></i></div></div>
+          <div class="skill"><strong>JavaScript</strong><div class="bar"><i style="width:80%"></i></div></div>
+          <div class="skill"><strong>React</strong><div class="bar"><i style="width:75%"></i></div></div>
+        </div>
+      </section>
+
+      <aside class="card">
+        <h3>Contato rápido</h3>
+        <p style="color:var(--muted)">Mande um e-mail ou me conecte no LinkedIn</p>
+        <div style="margin-top:12px">
+          <p style="margin:4px 0"><strong>Email:</strong> arthursouzadeoliveira70@gmail.com</p>
+          <p style="margin:4px 0"><strong>Local:</strong> São Paulo, Brasil</p>
+        </div>
+
+        <h3 style="margin-top:14px">Serviços</h3>
+        <ul style="color:var(--muted);padding-left:18px;margin:6px 0">
+          <li>Design de interfaces</li>
+          <li>Desenvolvimento front-end</li>
+          <li>Consultoria em performance</li>
+        </ul>
+      </aside>
+    </main>
+
+    <section id="projects" class="card" style="margin-top:18px">
+      <h2>Projetos</h2>
+      <div class="projects-grid">
+        <article class="proj">
+          <div class="thumb">Projeto Hotel</div>
+          <h3>Sistema de Hotel</h3>
+          <p>Plataforma para gerenciamento de reservas e check-in/check-out online.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span></div>
+        </article>
+
+        <article class="proj">
+          <div class="thumb">Projeto Academia</div>
+          <h3>App de Academia</h3>
+          <p>Aplicativo web para treinos personalizados, controle de séries e progresso.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">Firebase</span></div>
+        </article>
+
+        <article class="proj">
+          <div class="thumb">Projeto Filmes</div>
+          <h3>Catálogo de Filmes</h3>
+          <p>Catálogo interativo com busca, filtros e integração com API de filmes.</p>
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">API REST</span></div>
+        </article>
+
+        <article class="proj">
+          <div class="thumb">Projeto Loja</div>
+          <h3>Loja de Doces</h3>
+          <p>Loja online responsiva para venda de doces com carrinho e checkout.</p>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h2>Experiência</h2>
+      <div class="exp-item">
+        <div style="min-width:110px"><strong>2024–2025</strong><br><small style="color:var(--muted)">Freelancer</small></div>
+        <div>
+          <h4>Frontend Developer</h4>
+          <p>Desenvolvi projetos pessoais e para clientes, aplicando boas práticas de UI/UX, responsividade e performance.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h2>Contato</h2>
+      <form action="mailto:arthursouzadeoliveira70@gmail.com" method="post" enctype="text/plain">
+        <div class="contact-grid">
+          <div class="field"><label>Nome</label><input type="text" name="Nome" placeholder="Seu nome aqui" /></div>
+          <div class="field"><label>Email</label><input type="email" name="Email" placeholder="seuemail@gmail.com" /></div>
+        </div>
+        <div style="margin-top:10px" class="field"><label>Mensagem</label><textarea name="Mensagem" placeholder="Oi! Gostaria de conversar sobre..."></textarea></div>
+        <div style="margin-top:10px"><button type="submit" class="btn">Enviar mensagem</button></div>
+      </form>
+    </section>
+
+    <!-- NOVA SEÇÃO DE MÍDIA & REDES -->
+    <section class="card" style="margin-top:18px">
+      <h2>Mídia & Redes</h2>
+
+      <div class="cta" style="margin-top:14px">
+        <a class="btn" href="https://www.youtube.com/@rad1odem0n_alastor" target="_blank">🎥 Meu Canal no YouTube</a>
+        <a class="btn" href="https://www.youtube.com/playlist?list=PLKp6GrSJmPZH6FD0HIoy36ZNVSUXbuNND" target="_blank">🎵 Minha Playlist</a>
+        <a class="btn" href="https://github.com/ArthurS0" target="_blank">💻 Meu GitHub</a>
+      </div>
+    </section>
+    <!-- FIM DA NOVA SEÇÃO -->
+
+    <footer>
+      <p>Feito com ❤️ — Arthur Souza de Oliveira</p>
+    </footer>
+  </div>
+
+  <script>
+    document.querySelectorAll('.proj .thumb').forEach(t => {
+      t.addEventListener('click', ()=>{
+        alert('Aqui você pode abrir um modal com detalhes e links do projeto.');
+      })
+    })
+  </script>
+</body>
+</html>
